@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ki-84.github.io/kikitore-support/sitemap.xml

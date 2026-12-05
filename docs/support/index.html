@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート・お問い合わせ — キキトレ</title>
+  <meta name="description" content="iOSアプリ「キキトレ」の使い方、よくある質問、音声認識のトラブルシューティング、お問い合わせ窓口をご案内します。">
+  <link rel="canonical" href="https://ki-84.github.io/kikitore-support/support/">
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../">
+        <img class="brand-icon" src="../assets/images/app-icon.png" alt="キキトレ" width="38" height="38">
+        <span>キキトレ</span>
+      </a>
+      <nav class="nav-links" aria-label="メインナビゲーション">
+        <a href="../#science">科学的根拠</a>
+        <a href="../#demo">音声デモ</a>
+        <a href="../#pricing">料金プラン</a>
+        <a href="./" aria-current="page">サポート</a>
+        <a href="../privacy/">プライバシー</a>
+        <a href="../terms/">利用規約</a>
+      </nav>
+      <a class="btn btn-secondary btn-sm" href="../">トップへ戻る</a>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container">
+      <div class="eyebrow">SUPPORT ・ サポート</div>
+      <h1>サポート・お問い合わせ</h1>
+      <p class="doc-meta">キキトレ（iOS 18.0 以降対応）の使い方、よくあるトラブルの解決方法、お問い合わせ窓口です。</p>
+    </div>
+  </section>
+
+  <main class="container doc-content">
+    <section class="doc-card">
+      <h2>お問い合わせ窓口</h2>
+      <p>不具合のご報告、機能のご要望、使い方のご相談は GitHub Issues の専用フォームから受け付けています。</p>
+      <div class="notice-box">
+        <strong>送信前のご注意：</strong>GitHub での送信には GitHub アカウントでのログインが必要となり、投稿内容および添付画像は公開されます。個人情報（氏名・メールアドレス・電話番号・購入レシートの個人特定情報など）は記載しないでください。
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:16px;">
+        <a class="btn btn-primary btn-sm" href="https://github.com/ki-84/kikitore-support/issues/new?template=support.yml" target="_blank" rel="noopener">不具合・使い方を相談する（GitHub）</a>
+        <a class="btn btn-secondary btn-sm" href="https://github.com/ki-84/kikitore-support/issues/new?template=feature.yml" target="_blank" rel="noopener">機能や作品の要望を送る（GitHub）</a>
+      </div>
+    </section>
+
+    <section class="doc-card">
+      <h2>音声認識・マイクが動作しないときの確認手順</h2>
+      <ol>
+        <li>iPhone の <strong>「設定 &gt; アプリ &gt; キキトレ」</strong> を開き、<strong>「マイク」</strong> と <strong>「音声認識」</strong> の両方がオンになっているか確認してください。</li>
+        <li>iPhone の <strong>「設定 &gt; 一般 &gt; キーボード &gt; 音声入力」</strong> で英語（アメリカ）のオンデバイス音声入力が有効かご確認ください。</li>
+        <li>サイレントモード（消音スイッチ）や Bluetooth イヤホンの接続状況により、効果音やお手本動画の音量が小さくなる場合があります。音量ボタンでメディア音量を調整してください。</li>
+      </ol>
+    </section>
+
+    <section class="doc-card">
+      <h2>サブスクリプションの復元・解約方法</h2>
+      <h3>機種変更や再インストール時の復元</h3>
+      <p>キキトレ内の <strong>「記録・設定」タブ &gt; 「購入履歴を復元する」</strong>（または Pro 案内画面の「以前の購入を復元する」）をタップすると、購入済みの Apple Account で Pro 権限が復元されます。</p>
+      <h3>サブスクリプションの解約・プラン変更</h3>
+      <p>解約はアプリ削除だけでは完了しません。更新日の 24 時間前までに、iPhone の <strong>「設定 &gt; Apple Account（最上部の名前） &gt; サブスクリプション &gt; キキトレ」</strong> から「サブスクリプションをキャンセルする」を選択してください。</p>
+    </section>
+
+    <section class="doc-card">
+      <h2>採点ロジックについて（弱音OKの仕組み）</h2>
+      <p>キキトレは英語の強弱リズムに基づき、意味の核になる「大切な語（山）」を重点評価し、つなぎの弱い機能語（<code>a / to / the / is / of</code> 等）の不明瞭さや脱落を減点・警告しない設計です。詳しい言語学的背景は <a href="../sources/">収録素材ライセンス・学術出典ページ</a> をご覧ください。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 キキトレ (ki-84).</span>
+        <span><a href="../">トップ</a> / <a href="../privacy/">プライバシーポリシー</a> / <a href="../terms/">利用規約</a> / <a href="../sources/">出典・ライセンス</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

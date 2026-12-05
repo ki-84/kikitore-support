@@ -1,0 +1,26 @@
+name: 不具合報告・使い方のお問い合わせ
+description: キキトレの不具合、音声認識のトラブル、購入の復元などについて相談する
+title: "[サポート] "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **送信前のご注意**：このフォームの投稿内容と添付画像は GitHub 上で公開されます。氏名・メールアドレス・電話番号・購入レシートの個人特定情報などは記載しないでください。
+  - type: textarea
+    id: details
+    attributes:
+      label: お困りの内容
+      placeholder: どの画面で何が起きたか、できるだけ具体的にご記入ください。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: ご利用の端末・iOSバージョン（任意）
+      placeholder: 例：iPhone 15 / iOS 18.4
+  - type: input
+    id: app_version
+    attributes:
+      label: アプリのバージョン（任意）
+      placeholder: 例：1.0.0

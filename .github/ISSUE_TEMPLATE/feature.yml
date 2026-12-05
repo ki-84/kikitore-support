@@ -1,0 +1,16 @@
+name: 機能・収録作品のリクエスト
+description: 追加してほしい機能やテーマ・音声変化ドリルなどのご要望を送る
+title: "[要望] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **送信前のご注意**：投稿内容は公開されます。個人情報は記載しないでください。
+  - type: textarea
+    id: request
+    attributes:
+      label: ご要望の内容
+      placeholder: 例：カフェ注文やビジネス会議のシーンをもっと増やしてほしい、など
+    validations:
+      required: true
