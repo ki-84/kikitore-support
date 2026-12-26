@@ -7,86 +7,96 @@
   <meta name="description" content="iOSアプリ「キキトレ」および有料サブスクリプション「キキトレ Pro」の利用規約です。">
   <link rel="canonical" href="https://ki-84.github.io/kikitore-support/terms/">
   <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <script>
+    (function(){try{var p=new URLSearchParams(location.search).get("lang");var s=localStorage.getItem("kikitore_site_lang");var l=(p||s||(navigator.languages&&navigator.languages[0])||navigator.language||"en").toLowerCase();if(!l.startsWith("ja")){document.documentElement.classList.add("i18n-loading");setTimeout(function(){document.documentElement.classList.remove("i18n-loading");},800);}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
-<body>
+<body data-page="terms">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="../">
-        <img class="brand-icon" src="../assets/images/app-icon.png" alt="キキトレ" width="38" height="38">
-        <span>キキトレ</span>
+        <img class="brand-icon" src="../assets/images/app-icon.png" alt="キキトレ" data-i18n-alt="common.brand" width="38" height="38">
+        <span data-i18n="common.brand">キキトレ</span>
       </a>
-      <nav class="nav-links" aria-label="メインナビゲーション">
-        <a href="../#science">科学的根拠</a>
-        <a href="../#pricing">料金プラン</a>
-        <a href="../support/">サポート</a>
-        <a href="../privacy/">プライバシー</a>
-        <a href="./" aria-current="page">利用規約</a>
+      <nav class="nav-links" aria-label="メインナビゲーション" data-i18n-aria="common.navAria">
+        <a href="../#science" data-i18n="common.navScience">科学的根拠</a>
+        <a href="../#pricing" data-i18n="common.navPricing">料金プラン</a>
+        <a href="../support/" data-i18n="common.navSupport">サポート</a>
+        <a href="../privacy/" data-i18n="common.navPrivacy">プライバシー</a>
+        <a href="./" aria-current="page" data-i18n="common.navTerms">利用規約</a>
       </nav>
-      <a class="btn btn-secondary btn-sm" href="../">トップへ戻る</a>
+      <div class="header-actions">
+        <select id="lang-switcher" class="lang-select" aria-label="言語を選択" data-i18n-aria="common.langAria">
+          <option value="ja">日本語</option>
+        </select>
+        <a class="btn btn-secondary btn-sm" href="../" data-i18n="common.backHome">トップへ戻る</a>
+      </div>
     </div>
   </header>
 
   <section class="doc-hero">
     <div class="container">
-      <div class="eyebrow">TERMS OF USE</div>
-      <h1>利用規約</h1>
-      <p class="doc-meta">最終改定日：2026年12月13日 ／ 運営者：ki-84</p>
+      <div class="eyebrow" data-i18n="terms.eyebrow">TERMS OF USE</div>
+      <h1 data-i18n="terms.title">利用規約</h1>
+      <p class="doc-meta" data-i18n="terms.meta">最終改定日：2026年12月26日 ／ 運営者：ki-84</p>
     </div>
   </section>
 
   <main class="container doc-content">
     <section class="doc-card">
-      <h2>1. 適用範囲</h2>
-      <p>本規約は、ki-84（以下「開発者」）が提供する iOS アプリ「キキトレ」（以下「本アプリ」）および関連サービスの利用条件を定めるものです。ユーザーは本アプリを利用することで本規約に同意したものとみなされます。</p>
+      <h2 data-i18n="terms.s1Title">1. 適用範囲</h2>
+      <p data-i18n="terms.s1P">本規約は、ki-84（以下「開発者」）が提供する iOS アプリ「キキトレ」（以下「本アプリ」）および関連サービスの利用条件を定めるものです。ユーザーは本アプリを利用することで本規約に同意したものとみなされます。</p>
     </section>
 
     <section class="doc-card">
-      <h2>2. 無料サンプルおよび有料サブスクリプション（キキトレ Pro）</h2>
+      <h2 data-i18n="terms.s2Title">2. 無料サンプルおよび有料サブスクリプション（キキトレ Pro）</h2>
       <ul>
-        <li>アプリは無料でダウンロードでき、LV.1 初級ストーリーの最初の 3 レッスンをお試しいただけます。</li>
-        <li>有料プラン「キキトレ Pro」（月額プラン / 年額プラン）では、全ストーリー・全レッスン・本編ドラマ動画・弱点レポート＆集中ドリルなどすべての機能をご利用いただけます。</li>
-        <li>日本の App Store での配信開始時の予定料金は月額480円、年額4,800円（税込）です。購入時に App Store に表示される金額が適用されます。</li>
+        <li data-i18n="terms.s2Li1">アプリは無料でダウンロードでき、LV.1 初級ストーリーの最初の 3 レッスンをお試しいただけます。</li>
+        <li data-i18n="terms.s2Li2">有料プラン「キキトレ Pro」（月額プラン / 年額プラン）では、全ストーリー・全レッスン・本編ドラマ動画・弱点レポート＆集中ドリルなどすべての機能をご利用いただけます。</li>
+        <li data-i18n="terms.s2Li3">日本の App Store での提供料金は月額480円、年額4,800円（税込）です。各地域の App Store で購入時に表示される現地価格が適用されます。</li>
       </ul>
     </section>
 
     <section class="doc-card">
-      <h2>3. 無料トライアル・自動更新・解約</h2>
+      <h2 data-i18n="terms.s3Title">3. 無料トライアル・自動更新・解約</h2>
       <ul>
-        <li>初回無料体験の対象の方は、月額・年額のいずれか1つのプランで3日間無料で体験できます。無料体験終了後、選択したプランの料金が Apple Account に請求されます。</li>
-        <li>サブスクリプションは、現在の購読期間が終了する<strong>24 時間前までに</strong>ユーザーが解約手続きを行わない限り、同一条件で自動的に更新されます。</li>
-        <li>解約およびプラン変更は、iPhone の<strong>「設定 &gt; Apple Account &gt; サブスクリプション」</strong>からいつでも行えます。アプリをアンインストールするだけでは解約されません。</li>
-        <li>課金・返金は Apple Inc. の App Store 規約に従い Apple が処理します。返金をご希望の場合は Apple のサポート窓口（reportaproblem.apple.com）よりお手続きください。</li>
+        <li data-i18n="terms.s3Li1">初回無料体験の対象の方は、月額・年額のいずれか1つのプランで3日間無料で体験できます。無料体験終了後、選択したプランの料金が Apple Account に請求されます。</li>
+        <li data-i18n-html="terms.s3Li2">サブスクリプションは、現在の購読期間が終了する<strong>24 時間前までに</strong>ユーザーが解約手続きを行わない限り、同一条件で自動的に更新されます。</li>
+        <li data-i18n-html="terms.s3Li3">解約およびプラン変更は、iPhone の<strong>「設定 &gt; Apple Account &gt; サブスクリプション」</strong>からいつでも行えます。アプリをアンインストールするだけでは解約されません。</li>
+        <li data-i18n="terms.s3Li4">課金・返金は Apple Inc. の App Store 規約に従い Apple が処理します。返金をご希望の場合は Apple のサポート窓口（reportaproblem.apple.com）よりお手続きください。</li>
       </ul>
     </section>
 
     <section class="doc-card">
-      <h2>4. 知的財産権・収録コンテンツ</h2>
-      <p>本アプリのソフトウェア、UI デザイン、採点アルゴリズム、日本語解説・語彙注釈の著作権は開発者に帰属します。同梱されている実写ネイティブ映像・音声素材は Public Domain および Creative Commons Attribution (CC BY 3.0) ライセンスに基づき適法に利用しています（詳細は <a href="../sources/">出典・ライセンスページ</a> をご覧ください）。</p>
+      <h2 data-i18n="terms.s4Title">4. 知的財産権・収録コンテンツ</h2>
+      <p data-i18n-html="terms.s4P">本アプリのソフトウェア、UI デザイン、採点アルゴリズム、34言語の翻訳・解説・語彙注釈の著作権は開発者に帰属します。同梱されている実写・3Dネイティブ映像・音声素材は Public Domain および Creative Commons Attribution (CC BY 3.0 / CC BY 4.0) ライセンスに基づき適法に利用しています（詳細は <a href="../sources/">出典・ライセンスページ</a> をご覧ください）。</p>
     </section>
 
     <section class="doc-card">
-      <h2>5. 禁止事項および免責</h2>
+      <h2 data-i18n="terms.s5Title">5. 禁止事項および免責</h2>
       <ul>
-        <li>本アプリのリバースエンジニアリング、無断再配布、商用転用を禁止します。</li>
-        <li>オンデバイス音声認識の精度は周囲の騒音環境・発話環境・OS バージョンにより変動する場合があります。開発者は本アプリの学習効果や特定試験の合格を保証するものではありません。</li>
-        <li>開発者は、法令上免責が認められない場合を除き、本アプリの利用により生じた間接損害について責任を負いません。</li>
+        <li data-i18n="terms.s5Li1">本アプリのリバースエンジニアリング、無断再配布、商用転用を禁止します。</li>
+        <li data-i18n="terms.s5Li2">オンデバイス音声認識の精度は周囲の騒音環境・発話環境・OS バージョンにより変動する場合があります。開発者は本アプリの学習効果や特定試験の合格を保証するものではありません。</li>
+        <li data-i18n="terms.s5Li3">開発者は、法令上免責が認められない場合を除き、本アプリの利用により生じた間接損害について責任を負いません。</li>
       </ul>
     </section>
 
     <section class="doc-card">
-      <h2>6. 準拠法・規約変更</h2>
-      <p>本規約は日本法に準拠します。開発者は必要に応じて本規約を改定できるものとし、改定後の規約は本ページに掲載した時点から効力を生じます。</p>
+      <h2 data-i18n="terms.s6Title">6. 準拠法・規約変更</h2>
+      <p data-i18n="terms.s6P">本規約は日本法に準拠します。開発者は必要に応じて本規約を改定できるものとし、改定後の規約は本ページに掲載した時点から効力を生じます。</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="padding-top:0;">
-        <span>&copy; 2026 キキトレ (ki-84).</span>
-        <span><a href="../">トップ</a> / <a href="../support/">サポート</a> / <a href="../privacy/">プライバシーポリシー</a> / <a href="../sources/">出典・ライセンス</a></span>
+        <span data-i18n="common.footerCopyShort">&copy; 2026 キキトレ (ki-84).</span>
+        <span><a href="../" data-i18n="common.footerHome">トップ</a> / <a href="../support/" data-i18n="common.navSupport">サポート</a> / <a href="../privacy/" data-i18n="common.footerPrivacy">プライバシーポリシー</a> / <a href="../sources/" data-i18n="common.navSources">出典・ライセンス</a></span>
       </div>
     </div>
   </footer>
+
+  <script src="../assets/i18n.js" data-i18n-base="../assets/i18n" defer></script>
 </body>
 </html>

@@ -9,30 +9,38 @@
   <link rel="icon" href="assets/images/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="キキトレ">
-  <meta property="og:title" content="字幕を外すと、聞き取れない。｜キキトレ">
-  <meta property="og:description" content="映画やドラマの535シーンで、つながる音・弱まる音を聴いて真似る。独自採点で苦手な音が見つかる、映画と会話のための英語リスニング。">
+  <meta property="og:site_name" content="キキトレ / English by Ear">
+  <meta property="og:title" content="字幕を外すと、聞き取れない。｜キキトレ / English by Ear">
+  <meta property="og:description" content="映画やドラマの535シーンで、つながる音・弱まる音を聴いて真似る。独自採点で苦手な音が見つかる、映画と会話のための英語リスニング（34言語対応）。">
   <meta property="og:url" content="https://ki-84.github.io/kikitore-support/">
   <meta property="og:image" content="https://ki-84.github.io/kikitore-support/assets/images/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <script>
+    (function(){try{var p=new URLSearchParams(location.search).get("lang");var s=localStorage.getItem("kikitore_site_lang");var l=(p||s||(navigator.languages&&navigator.languages[0])||navigator.language||"en").toLowerCase();if(!l.startsWith("ja")){document.documentElement.classList.add("i18n-loading");setTimeout(function(){document.documentElement.classList.remove("i18n-loading");},800);}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-page="home">
   <header class="site-header landing-header">
     <div class="container header-inner">
       <a class="brand-link" href="./">
         <img class="brand-mark" src="assets/images/kikitore-mark.png" alt="" width="42" height="42">
-        <span class="brand-wordmark">キキトレ</span>
+        <span class="brand-wordmark" data-i18n="common.brand">キキトレ</span>
       </a>
-      <nav class="nav-links" aria-label="メインナビゲーション">
-        <a href="#science">科学的根拠</a>
-        <a href="#demo">音声デモ</a>
-        <a href="#screens">アプリ画面</a>
-        <a href="#works">収録作品</a>
-        <a href="#pricing">料金プラン</a>
-        <a href="support/">サポート</a>
+      <nav class="nav-links" aria-label="メインナビゲーション" data-i18n-aria="common.navAria">
+        <a href="#science" data-i18n="common.navScience">科学的根拠</a>
+        <a href="#demo" data-i18n="common.navDemo">音声デモ</a>
+        <a href="#screens" data-i18n="common.navScreens">アプリ画面</a>
+        <a href="#works" data-i18n="common.navWorks">収録作品</a>
+        <a href="#pricing" data-i18n="common.navPricing">料金プラン</a>
+        <a href="support/" data-i18n="common.navSupport">サポート</a>
       </nav>
-      <a class="btn btn-primary btn-sm" href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer">App Store で入手</a>
+      <div class="header-actions">
+        <select id="lang-switcher" class="lang-select" aria-label="言語を選択" data-i18n-aria="common.langAria">
+          <option value="ja">日本語</option>
+        </select>
+        <a class="btn btn-primary btn-sm" data-appstore-link href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer" data-i18n="common.ctaHeader">App Store で入手</a>
+      </div>
     </div>
   </header>
 
@@ -41,34 +49,35 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <p class="hero-kicker">映画と会話のための英語リスニング</p>
+          <p class="hero-kicker" data-i18n="hero.kicker">映画と会話のための英語リスニング</p>
           <h1 class="hero-title">
-            <span class="hero-line">字幕を外すと、</span>
-            <span class="hero-line accent">聞き取れない。</span>
+            <span class="hero-line" data-i18n="hero.line1">字幕を外すと、</span>
+            <span class="hero-line accent" data-i18n="hero.line2">聞き取れない。</span>
           </h1>
-          <p class="hero-desc">
+          <p class="hero-desc" data-i18n-html="hero.desc">
             <strong>字幕で読めばわかるのに、会話になると単語の切れ目がわからない。</strong>
             キキトレは、英語のつながる音・弱まる音を実写で聴き、声に出して真似るアプリです。独自採点で苦手な音を見つけて、集中的に練習できます。
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer">App Store で無料ダウンロード</a>
-            <a class="btn btn-secondary" href="#demo">実際の音声を聴く</a>
+            <a class="btn btn-primary" data-appstore-link href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaPrimary">App Store で無料ダウンロード</a>
+            <a class="btn btn-secondary" href="#demo" data-i18n="hero.ctaSecondary">実際の音声を聴く</a>
           </div>
-          <ul class="hero-trust" aria-label="キキトレの特長">
-            <li><strong>535</strong> 映像レッスン</li>
-            <li><strong>8</strong> 収録コース</li>
-            <li>端末内で発音を診断</li>
+          <ul class="hero-trust" aria-label="キキトレの特長" data-i18n-aria="hero.trustAria">
+            <li data-i18n-html="hero.trust1"><strong>535</strong> 映像レッスン</li>
+            <li data-i18n-html="hero.trust2"><strong>8</strong> 収録コース</li>
+            <li data-i18n-html="hero.trust3"><strong>34</strong> 言語対応</li>
+            <li data-i18n="hero.trust4">端末内で発音を診断</li>
           </ul>
         </div>
 
         <div class="hero-visual">
           <div class="hero-photo-frame">
-            <img src="assets/images/hero-lifestyle.jpg" alt="朝のカフェでヘッドホンをつけてキキトレで英語を聴く女性" width="1440" height="810">
+            <img src="assets/images/hero-lifestyle.jpg" alt="朝のカフェでヘッドホンをつけてキキトレで英語を聴く女性" data-i18n-alt="hero.photoAlt" width="1440" height="810">
           </div>
           <div class="hero-floating-phone" aria-hidden="true">
             <img src="assets/images/screen-training.jpg" alt="" width="760" height="1648">
           </div>
-          <p class="hero-method">聴く <span aria-hidden="true">→</span> 真似る <span aria-hidden="true">→</span> 苦手な音を練習</p>
+          <p class="hero-method" data-i18n-html="hero.method">聴く <span aria-hidden="true">→</span> 真似る <span aria-hidden="true">→</span> 苦手な音を練習</p>
         </div>
       </div>
     </section>
@@ -77,35 +86,35 @@
     <section id="science" class="section section-soft">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow">SCIENTIFIC EVIDENCE ・ 学術研究の知見</div>
-          <h2 class="section-title">
+          <div class="eyebrow" data-i18n="science.eyebrow">SCIENTIFIC EVIDENCE ・ 学術研究の知見</div>
+          <h2 class="section-title" data-i18n-html="science.title">
             <span class="ib">なぜ「明瞭に喋る採点」では</span><br>
             <span class="ib">上級ネイティブ英語が</span><span class="ib">聞こえないのか？</span>
           </h2>
-          <p class="section-lead">
+          <p class="section-lead" data-i18n="science.lead">
             英語は1文字ずつ均一に読む言語ではありません。音声学・心理言語学の研究が明らかにした「リアルな英語の構造」に合わせて、キキトレの採点エンジンは設計されています。
           </p>
         </div>
 
         <div class="wave-feature">
           <div class="wave-photo">
-            <img src="assets/images/rhythm-wave-visual.jpg" alt="強い山と柔らかく流れる谷を表す英語の強弱リズム波形ビジュアル" width="1440" height="810">
+            <img src="assets/images/rhythm-wave-visual.jpg" alt="強い山と柔らかく流れる谷を表す英語の強弱リズム波形ビジュアル" data-i18n-alt="science.waveAlt" width="1440" height="810">
           </div>
           <div>
-            <h3 style="margin:0 0 10px; font-size:1.35rem; font-weight:900;">
+            <h3 style="margin:0 0 10px; font-size:1.35rem; font-weight:900;" data-i18n-html="science.waveTitle">
               大切な語（山）はハッキリ。<br>つなぎ語（谷）は不明瞭でいい。
             </h3>
-            <p style="margin:0; color:var(--text-muted); font-size:0.94rem;">
+            <p style="margin:0; color:var(--text-muted); font-size:0.94rem;" data-i18n-html="science.waveDesc">
               従来の発音アプリは <code>a</code> や <code>to</code> まで辞書通りに発音させ、少しでも曖昧だと減点します。しかしネイティブ自身がわざと省力・脱力して話す音を「間違い」として矯正していては、映画や海外ドラマの速い上級英語とは一生噛み合いません。
             </p>
             <div class="compare-grid">
               <div class="compare-box bad">
-                <h4>✕ 従来の「明瞭発音」採点</h4>
-                <p>全単語をハッキリ言わないと減点 → 棒読みになり、音が消える上級ネイティブ会話が聞き取れない。</p>
+                <h4 data-i18n="science.badTitle">✕ 従来の「明瞭発音」採点</h4>
+                <p data-i18n="science.badDesc">全単語をハッキリ言わないと減点 → 棒読みになり、音が消える上級ネイティブ会話が聞き取れない。</p>
               </div>
               <div class="compare-box good">
-                <h4>◎ キキトレ「脱力リズム」採点</h4>
-                <p>山（大切語）を重視し、谷（機能語）の不明瞭・脱落は「弱音OK」。口で再現できるから一気に聞こえる。</p>
+                <h4 data-i18n="science.goodTitle">◎ キキトレ「脱力リズム」採点</h4>
+                <p data-i18n="science.goodDesc">山（大切語）を重視し、谷（機能語）の不明瞭・脱落は「弱音OK」。口で再現できるから一気に聞こえる。</p>
               </div>
             </div>
           </div>
@@ -113,37 +122,37 @@
 
         <div class="paper-grid">
           <article class="paper-card">
-            <span class="paper-tag">研究 1 ・ 大規模音声コーパス分析</span>
-            <div class="paper-stat">機能語の約40%が変化<br>約20%の音が脱落</div>
-            <h3>ネイティブ会話は辞書形とまるで別物</h3>
-            <p>
+            <span class="paper-tag" data-i18n="science.p1Tag">研究 1 ・ 大規模音声コーパス分析</span>
+            <div class="paper-stat" data-i18n-html="science.p1Stat">機能語の約40%が変化<br>約20%の音が脱落</div>
+            <h3 data-i18n="science.p1Title">ネイティブ会話は辞書形とまるで別物</h3>
+            <p data-i18n="science.p1Desc">
               自然なアメリカ英語会話（Buckeye Corpus）を分析した結果、機能語の約40%で音が辞書形から変化し約20%の音素が脱落。4〜6音節語では22%で2音節以上が丸ごと消えていることが確認されました。
             </p>
-            <div class="paper-cite">
+            <div class="paper-cite" dir="ltr">
               Keith Johnson (2004). "Massive reduction in conversational American English." Workshop on Spontaneous Speech, Tokyo (UC Berkeley / Ohio State Univ.).
             </div>
           </article>
 
           <article class="paper-card">
-            <span class="paper-tag">研究 2 ・ 心理言語学（韻律分節戦略）</span>
-            <div class="paper-stat">英語の脳は「強い山」で<br>単語の切れ目を認識</div>
-            <h3>弱く流す谷があるから意味が浮かぶ</h3>
-            <p>
+            <span class="paper-tag" data-i18n="science.p2Tag">研究 2 ・ 心理言語学（韻律分節戦略）</span>
+            <div class="paper-stat" data-i18n-html="science.p2Stat">英語の脳は「強い山」で<br>単語の切れ目を認識</div>
+            <h3 data-i18n="science.p2Title">弱く流す谷があるから意味が浮かぶ</h3>
+            <p data-i18n="science.p2Desc">
               英語ネイティブの脳は、強く発音される音節（山）を合図に単語を切り出す戦略（Metrical Segmentation Strategy）を使います。弱い音節（谷）は曖昧に流す前提で処理されるため、強弱の差こそがリスニングの鍵です。
             </p>
-            <div class="paper-cite">
+            <div class="paper-cite" dir="ltr">
               Anne Cutler &amp; Dennis Norris (1988). "The role of strong syllables in segmentation for lexical access." J. Exp. Psychol.: HPP, 14(1), 113–121.
             </div>
           </article>
 
           <article class="paper-card">
-            <span class="paper-tag">研究 3 ・ 第二言語リスニング習得</span>
-            <div class="paper-stat">聞こえない壁は語彙ではなく<br>「弱形と音の脱落」</div>
-            <h3>口で再現した音は耳でも解読できる</h3>
-            <p>
+            <span class="paper-tag" data-i18n="science.p3Tag">研究 3 ・ 第二言語リスニング習得</span>
+            <div class="paper-stat" data-i18n-html="science.p3Stat">聞こえない壁は語彙ではなく<br>「弱形と音の脱落」</div>
+            <h3 data-i18n="science.p3Title">口で再現した音は耳でも解読できる</h3>
+            <p data-i18n="science.p3Desc">
               中上級学習者がリアルな英語を聞き取れない最大の要因は、知っている単語が弱形・脱落で変形するギャップ。音声変化をそのまま声に出して体得する訓練が、映画・ドラマの上級英語を突破する最短ルートです。
             </p>
-            <div class="paper-cite">
+            <div class="paper-cite" dir="ltr">
               John Field (2008). <em>Listening in the Language Classroom</em> (Cambridge Univ. Press) / Yasuko Ito (2006). "Effect of Reduced Forms on ESL Learners' Input-Intake Process."
             </div>
           </article>
@@ -152,35 +161,35 @@
         <!-- Proprietary Engine Showcase -->
         <div class="engine-box" id="engine">
           <div class="engine-box-head">
-            <div class="eyebrow eyebrow-dark" style="margin-bottom:12px;">PROPRIETARY ENGINE ・ キキトレ独自開発</div>
-            <h3><span class="ib">汎用の音声入力とは別物。</span><br><span class="ib">「英語ネイティブ脱力評価エンジン」を</span><span class="ib">端末内にフル搭載。</span></h3>
-            <p>
+            <div class="eyebrow eyebrow-dark" style="margin-bottom:12px;" data-i18n="science.engEyebrow">PROPRIETARY ENGINE ・ キキトレ独自開発</div>
+            <h3 data-i18n-html="science.engTitle"><span class="ib">汎用の音声入力とは別物。</span><br><span class="ib">「英語ネイティブ脱力評価エンジン」を</span><span class="ib">端末内にフル搭載。</span></h3>
+            <p data-i18n="science.engDesc">
               ただ英文の文字一致を見るだけのアプリではありません。言語学の知見を 4 つの解析モジュールに落とし込んだキキトレ独自エンジンが、あなたの発話をミリ秒単位・波形レベルでオンデバイス診断します。
             </p>
           </div>
           <div class="engine-grid">
             <div class="engine-item">
               <span class="engine-num">MODULE 01</span>
-              <h4>山・谷 自動重み付け</h4>
-              <p>意味の核「山（大切語）」を 7.5 倍重視し、「谷（弱音機能語）」の曖昧さ・脱落を「弱音OK」として自然許容。</p>
+              <h4 data-i18n="science.m1Title">山・谷 自動重み付け</h4>
+              <p data-i18n="science.m1Desc">意味の核「山（大切語）」を 7.5 倍重視し、「谷（弱音機能語）」の曖昧さ・脱落を「弱音OK」として自然許容。</p>
             </div>
             <div class="engine-item">
               <span class="engine-num">MODULE 02</span>
-              <h4>6大音声変化ミリ秒解析</h4>
-              <p>単語間の連結切れ・フラップT・同化・弱形の言いすぎ（長すぎる発音）をタイミング差分から精密検出。</p>
+              <h4 data-i18n="science.m2Title">6大音声変化ミリ秒解析</h4>
+              <p data-i18n="science.m2Desc">単語間の連結切れ・フラップT・同化・弱形の言いすぎ（長すぎる発音）をタイミング差分から精密検出。</p>
             </div>
             <div class="engine-item">
               <span class="engine-num">MODULE 03</span>
-              <h4>日本人特化・音素ズレ処方</h4>
-              <p>L/R・TH・V/F・母音長短・語末カタカナ母音混入を自動診断し、口と舌の動きだけで具体的に指導。</p>
+              <h4 data-i18n="science.m3Title">日本人特化・音素ズレ処方</h4>
+              <p data-i18n="science.m3Desc">L/R・TH・V/F・母音長短・語末カタカナ母音混入を自動診断し、口と舌の動きだけで具体的に指導。</p>
             </div>
             <div class="engine-item">
               <span class="engine-num">MODULE 04</span>
-              <h4>強弱波形シンクロ比較</h4>
-              <p>ネイティブ実写音声とのテンポ比・声の強弱コントラスト（エネルギーの波）をリアルタイム採点。</p>
+              <h4 data-i18n="science.m4Title">強弱波形シンクロ比較</h4>
+              <p data-i18n="science.m4Desc">ネイティブ実写音声とのテンポ比・声の強弱コントラスト（エネルギーの波）をリアルタイム採点。</p>
             </div>
           </div>
-          <p class="engine-footnote">
+          <p class="engine-footnote" data-i18n="science.engFootnote">
             ※ すべて iPhone 端末内で完結するオンデバイス設計（外部サーバー送信ゼロ・オフライン動作・追加通信量ゼロ）。
           </p>
         </div>
@@ -191,60 +200,60 @@
     <section id="demo" class="section section-dark">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow eyebrow-dark">INTERACTIVE DEMO ・ アプリ同梱の実音声で体感</div>
-          <h2 class="section-title">
+          <div class="eyebrow eyebrow-dark" data-i18n="demo.eyebrow">INTERACTIVE DEMO ・ アプリ同梱の実音声で体感</div>
+          <h2 class="section-title" data-i18n-html="demo.title">
             <span class="ib">まずは文字を見ずに、</span><br>
             <span class="ib">「山と谷」を</span><span class="ib">3秒だけ聴いてみよう</span>
           </h2>
-          <p class="section-lead">
+          <p class="section-lead" data-i18n="demo.lead">
             キキトレに収録されているネイティブ実写動画の本物の音声です。ブラインド再生のあと「山と谷の正体」をめくって、脱力採点の仕組みを体験してみてください。
           </p>
         </div>
 
         <div class="demo-shell">
-          <div class="demo-tabs" role="tablist" aria-label="デモフレーズ選択">
-            <button type="button" class="demo-tab is-active" data-demo-key="dinner">LV.1 夕飯づくり（want to の弱形）</button>
-            <button type="button" class="demo-tab" data-demo-key="supermarket">LV.1 道案内（Is there a の連結・弱音）</button>
-            <button type="button" class="demo-tab" data-demo-key="freaky">LV.3 実写映画（フラップT・高速会話）</button>
+          <div class="demo-tabs" role="tablist" aria-label="デモフレーズ選択" data-i18n-aria="demo.tabsAria">
+            <button type="button" class="demo-tab is-active" data-demo-key="dinner" data-i18n="demo.tabDinner">LV.1 夕飯づくり（want to の弱形）</button>
+            <button type="button" class="demo-tab" data-demo-key="supermarket" data-i18n="demo.tabSupermarket">LV.1 道案内（Is there a の連結・弱音）</button>
+            <button type="button" class="demo-tab" data-demo-key="freaky" data-i18n="demo.tabFreaky">LV.3 実写映画（フラップT・高速会話）</button>
           </div>
 
           <div class="demo-stage">
             <div class="demo-player-card">
               <div class="demo-meta">
                 <span class="demo-level-pill" id="demo-level">LV.1 初級</span>
-                <span>ブラインド再生モード</span>
+                <span data-i18n="demo.blindMode">ブラインド再生モード</span>
               </div>
 
               <div class="audio-controls">
                 <button type="button" class="btn-play" id="demo-play">▶ ネイティブ音声を聴く</button>
-                <button type="button" class="btn-speed" data-speed="0.85">0.85x ゆっくり</button>
-                <button type="button" class="btn-speed is-active" data-speed="1.0">1.0x ネイティブ速度</button>
+                <button type="button" class="btn-speed" data-speed="0.85" data-i18n="demo.speedSlow">0.85x ゆっくり</button>
+                <button type="button" class="btn-speed is-active" data-speed="1.0" data-i18n="demo.speedNormal">1.0x ネイティブ速度</button>
               </div>
 
-              <div class="stress-dots-bar" id="demo-dots" aria-label="強弱リズムの目安"></div>
+              <div class="stress-dots-bar" id="demo-dots" aria-label="強弱リズムの目安" data-i18n-aria="demo.dotsAria"></div>
 
               <button type="button" class="btn-reveal" id="demo-reveal">聞き取れた？ 山と谷の正体を見る</button>
             </div>
 
             <div class="demo-result-card">
               <div id="demo-blind-notice" style="margin:auto 0; text-align:center; padding:18px 8px;">
-                <p style="margin:0 0 8px; font-weight:900; font-size:1.08rem; color:#ffffff;">文字は隠されています（Blind-First）</p>
-                <p style="margin:0; font-size:0.88rem; color:#94a3b8;">
+                <p style="margin:0 0 8px; font-weight:900; font-size:1.08rem; color:#ffffff;" data-i18n="demo.blindTitle">文字は隠されています（Blind-First）</p>
+                <p style="margin:0; font-size:0.88rem; color:#94a3b8;" data-i18n="demo.blindDesc">
                   まずは左のボタンで音だけを聴き、「強く響く山」と「消えそうな谷」を感じ取ったら「山と谷の正体を見る」を押してみてください。
                 </p>
               </div>
 
               <div id="demo-reveal-panel" hidden>
                 <div style="margin-bottom:10px;">
-                  <div id="demo-transcript" style="font-size:1.25rem; font-weight:900; color:#ffffff;"></div>
+                  <div id="demo-transcript" dir="ltr" style="font-size:1.25rem; font-weight:900; color:#ffffff;"></div>
                   <div id="demo-translation" style="font-size:0.88rem; color:#cbd5e1;"></div>
                 </div>
-                <div class="sound-guide-line" id="demo-sound-guide" style="margin-bottom:12px;"></div>
-                <div class="demo-tokens" id="demo-tokens" style="margin-bottom:14px;"></div>
+                <div class="sound-guide-line" id="demo-sound-guide" dir="ltr" style="margin-bottom:12px;"></div>
+                <div class="demo-tokens" id="demo-tokens" dir="ltr" style="margin-bottom:14px;"></div>
                 <div class="demo-score-row" style="margin-bottom:12px;">
-                  <div class="demo-pillar"><span>大切語（55%）</span><strong id="score-peak">98%</strong></div>
-                  <div class="demo-pillar"><span>音声変化（25%）</span><strong id="score-connected">95%</strong></div>
-                  <div class="demo-pillar"><span>リズム（20%）</span><strong id="score-rhythm">96%</strong></div>
+                  <div class="demo-pillar"><span data-i18n="demo.scorePeak">大切語（55%）</span><strong id="score-peak">98%</strong></div>
+                  <div class="demo-pillar"><span data-i18n="demo.scoreConnected">音声変化（25%）</span><strong id="score-connected">95%</strong></div>
+                  <div class="demo-pillar"><span data-i18n="demo.scoreRhythm">リズム（20%）</span><strong id="score-rhythm">96%</strong></div>
                 </div>
                 <div class="demo-verdict" id="demo-verdict"></div>
               </div>
@@ -258,12 +267,12 @@
     <section id="screens" class="section">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow">APP EXPERIENCE ・ 実際のiPhone画面</div>
-          <h2 class="section-title">
+          <div class="eyebrow" data-i18n="screens.eyebrow">APP EXPERIENCE ・ 実際のiPhone画面</div>
+          <h2 class="section-title" data-i18n-html="screens.title">
             <span class="ib">1フレーズ15秒。</span><span class="ib">縦スクロール不要で</span><br>
             <span class="ib">聴く → 真似る → 納得まで</span><span class="ib">一気通貫</span>
           </h2>
-          <p class="section-lead">
+          <p class="section-lead" data-i18n="screens.lead">
             練習に集中できるよう、画面設計から音の演出まで徹底的に磨き上げました。合格時の気持ちよいチャイム音とともに、毎日5分でテンポよく続けられます。
           </p>
         </div>
@@ -271,56 +280,56 @@
         <div class="screens-grid">
           <article class="screen-card">
             <div class="phone-bezel">
-              <img src="assets/images/screen-training.jpg" alt="キキトレ練習画面：実写動画とマイクボタンが1画面に収まるレイアウト" width="760" height="1648" loading="lazy">
+              <img src="assets/images/screen-training.jpg" alt="キキトレ練習画面：実写動画とマイクボタンが1画面に収まるレイアウト" data-i18n-alt="screens.s1Alt" width="760" height="1648" loading="lazy">
             </div>
-            <span class="step-badge">STEP 1 ・ ブラインド練習</span>
-            <h3>文字を見ずに、実写ネイティブをそのまま真似る</h3>
-            <p>下部字幕を除去した実写動画の口元と音だけに集中。0.75x / 0.85x / 1.0x 切替と「前後を動画で見る」もワンタップ。</p>
+            <span class="step-badge" data-i18n="screens.s1Badge">STEP 1 ・ ブラインド練習</span>
+            <h3 data-i18n="screens.s1Title">文字を見ずに、実写ネイティブをそのまま真似る</h3>
+            <p data-i18n="screens.s1Desc">下部字幕を除去した実写動画の口元と音だけに集中。0.75x / 0.85x / 1.0x 切替と「前後を動画で見る」もワンタップ。</p>
           </article>
 
           <article class="screen-card">
             <div class="phone-bezel">
-              <img src="assets/images/screen-pass.jpg" alt="キキトレ即時判定画面：点数リングと合格スタンプ" width="760" height="1648" loading="lazy">
+              <img src="assets/images/screen-pass.jpg" alt="キキトレ即時判定画面：点数リングと合格スタンプ" data-i18n-alt="screens.s2Alt" width="760" height="1648" loading="lazy">
             </div>
-            <span class="step-badge">STEP 2 ・ 即時フィードバック</span>
-            <h3>録音直後にスコアと合格スタンプが即表示</h3>
-            <p>縦スクロール不要でマイク部分が点数リングへ瞬時に切替。大切な語とリズムが合っていれば、気持ちよい効果音とともに合格！</p>
+            <span class="step-badge" data-i18n="screens.s2Badge">STEP 2 ・ 即時フィードバック</span>
+            <h3 data-i18n="screens.s2Title">録音直後にスコアと合格スタンプが即表示</h3>
+            <p data-i18n="screens.s2Desc">縦スクロール不要でマイク部分が点数リングへ瞬時に切替。大切な語とリズムが合っていれば、気持ちよい効果音とともに合格！</p>
           </article>
 
           <article class="screen-card">
             <div class="phone-bezel">
-              <img src="assets/images/screen-advice.jpg" alt="キキトレ診断画面：大切語・音声変化・リズムの3軸と波形比較" width="760" height="1648" loading="lazy">
+              <img src="assets/images/screen-advice.jpg" alt="キキトレ診断画面：大切語・音声変化・リズムの3軸と波形比較" data-i18n-alt="screens.s3Alt" width="760" height="1648" loading="lazy">
             </div>
-            <span class="step-badge">STEP 3 ・ 強弱＆波形診断</span>
-            <h3>弱い語は「弱音OK」、大切な語だけ的確に指導</h3>
-            <p>「こもり音」の押し付けを廃止。大切な語の L/R・TH・V/F・母音ズレや、弱形の言いすぎ・連結切れだけをピンポイント解説します。</p>
+            <span class="step-badge" data-i18n="screens.s3Badge">STEP 3 ・ 強弱＆波形診断</span>
+            <h3 data-i18n="screens.s3Title">弱い語は「弱音OK」、大切な語だけ的確に指導</h3>
+            <p data-i18n="screens.s3Desc">「こもり音」の押し付けを廃止。大切な語の L/R・TH・V/F・母音ズレや、弱形の言いすぎ・連結切れだけをピンポイント解説します。</p>
           </article>
 
           <article class="screen-card">
             <div class="phone-bezel">
-              <img src="assets/images/screen-soundmap.jpg" alt="キキトレ解説・意味画面：日本語訳と単語カード・脱カタカナ音の正体" width="760" height="1648" loading="lazy">
+              <img src="assets/images/screen-soundmap.jpg" alt="キキトレ解説・意味画面：日本語訳と単語カード・脱カタカナ音の正体" data-i18n-alt="screens.s4Alt" width="760" height="1648" loading="lazy">
             </div>
-            <span class="step-badge">STEP 4 ・ 日本語訳＆語彙解説</span>
-            <h3>練習後に日本語訳・重要単語・音の正体を復習</h3>
-            <p>練習後に日本語訳・品詞つき単語カード・会話のポイントを確認できます。カタカナを使わず、英語本来の音の繋がりを視覚化します。</p>
+            <span class="step-badge" data-i18n="screens.s4Badge">STEP 4 ・ 日本語訳＆語彙解説</span>
+            <h3 data-i18n="screens.s4Title">練習後に日本語訳・重要単語・音の正体を復習</h3>
+            <p data-i18n="screens.s4Desc">練習後に日本語訳・品詞つき単語カード・会話のポイントを確認できます。カタカナを使わず、英語本来の音の繋がりを視覚化します。</p>
           </article>
 
           <article class="screen-card">
             <div class="phone-bezel">
-              <img src="assets/images/screen-weakness.jpg" alt="キキトレ弱点レポート画面：6大音声変化の得意苦手と集中ドリル" width="760" height="1648" loading="lazy">
+              <img src="assets/images/screen-weakness.jpg" alt="キキトレ弱点レポート画面：6大音声変化の得意苦手と集中ドリル" data-i18n-alt="screens.s5Alt" width="760" height="1648" loading="lazy">
             </div>
-            <span class="step-badge">STEP 5 ・ パーソナル弱点レポート</span>
-            <h3>あなたの弱点を6大音声変化から自動分析</h3>
-            <p>発話ログから弱形・脱落・フラップT・連結・同化・語末の飲み込みを自動採点。苦手な音だけを集めた集中ドリルへ1タップで直行できます。</p>
+            <span class="step-badge" data-i18n="screens.s5Badge">STEP 5 ・ パーソナル弱点レポート</span>
+            <h3 data-i18n="screens.s5Title">あなたの弱点を6大音声変化から自動分析</h3>
+            <p data-i18n="screens.s5Desc">発話ログから弱形・脱落・フラップT・連結・同化・語末の飲み込みを自動採点。苦手な音だけを集めた集中ドリルへ1タップで直行できます。</p>
           </article>
 
           <article class="screen-card">
             <div class="phone-bezel">
-              <img src="assets/images/screen-drama.jpg" alt="キキトレ本編ドラマ視聴プレイヤー画面" width="760" height="1648" loading="lazy">
+              <img src="assets/images/screen-drama.jpg" alt="キキトレ本編ドラマ視聴プレイヤー画面" data-i18n-alt="screens.s6Alt" width="760" height="1648" loading="lazy">
             </div>
-            <span class="step-badge">STEP 6 ・ 2レンジ連続ドラマ視聴</span>
-            <h3>ストーリーの非会話パートも丸ごと視聴＆会話だけリピート</h3>
-            <p>シーン遷移時は前後のリアクションや場面転換も途切れず自動再生（1タップで会話へスキップ可）。リピートや速度変更は会話パートだけ繰り返せます。</p>
+            <span class="step-badge" data-i18n="screens.s6Badge">STEP 6 ・ 2レンジ連続ドラマ視聴</span>
+            <h3 data-i18n="screens.s6Title">ストーリーの非会話パートも丸ごと視聴＆会話だけリピート</h3>
+            <p data-i18n="screens.s6Desc">シーン遷移時は前後のリアクションや場面転換も途切れず自動再生（1タップで会話へスキップ可）。リピートや速度変更は会話パートだけ繰り返せます。</p>
           </article>
         </div>
       </div>
@@ -331,100 +340,112 @@
       <div class="container">
         <div class="cinema-banner">
           <div class="cinema-photo">
-            <img src="assets/images/cinema-listening.jpg" alt="夜のモダンなリビングでヘッドホンをつけて洋画を笑顔で楽しむ男性" width="1440" height="810" loading="lazy">
+            <img src="assets/images/cinema-listening.jpg" alt="夜のモダンなリビングでヘッドホンをつけて洋画を笑顔で楽しむ男性" data-i18n-alt="works.cinemaAlt" width="1440" height="810" loading="lazy">
           </div>
           <div class="cinema-copy">
-            <div class="eyebrow eyebrow-dark">ULTIMATE GOAL ・ 上級英語の壁を超える</div>
-            <h3><span class="ib">LV.1 の日常会話から始めて、</span><br><span class="ib">映画・ドラマの上級英語が</span><span class="ib">聞こえる耳へ。</span></h3>
-            <p>
+            <div class="eyebrow eyebrow-dark" data-i18n="works.eyebrow">ULTIMATE GOAL ・ 上級英語の壁を超える</div>
+            <h3 data-i18n-html="works.bannerTitle"><span class="ib">LV.1 の日常会話から始めて、</span><br><span class="ib">映画・ドラマの上級英語が</span><span class="ib">聞こえる耳へ。</span></h3>
+            <p data-i18n="works.bannerDesc">
               初級のうちから「山はハッキリ、谷は脱力」の同じルールで練習するから、LV.3 の高速な映画セリフに進んでも耳が追いつきます。全8コース・535シーンのストーリー動画をアプリ内に収録しているため、機内や地下鉄でも通信量ゼロで学べます。
             </p>
-            <a class="btn btn-primary btn-sm" href="sources/">収録作品とライセンス詳細を見る</a>
+            <a class="btn btn-primary btn-sm" href="sources/" data-i18n="works.bannerBtn">収録作品とライセンス詳細を見る</a>
           </div>
         </div>
 
         <div class="works-grid">
           <article class="work-card">
             <div class="work-thumb">
-              <img src="assets/images/work-voa.jpg" alt="日常英会話ドラマ アナのワシントン新生活のワンシーン" width="720" height="405" loading="lazy">
-              <span class="work-level">LV.1 初級 ・ 全3話 74シーン</span>
+              <img src="assets/images/work-voa.jpg" alt="日常英会話ドラマ アナのワシントン新生活のワンシーン" data-i18n-alt="works.w1Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w1Level">LV.1 初級 ・ 全3話 96シーン</span>
             </div>
             <div class="work-body">
-              <h3>日常英会話ドラマ『アナのワシントン新生活』</h3>
-              <p>新居の夕飯づくり、間違い電話、ジム探し、初出社のドタバタまで全セリフを完全収録。最初の3シーンは無料でお試しできます。</p>
-              <div class="work-license">Public Domain（VOA Learning English）</div>
+              <h3 data-i18n="works.w1Title">日常英会話ドラマ『アナのワシントン新生活』</h3>
+              <p data-i18n="works.w1Desc">新居の夕飯づくり、間違い電話、ジム探し、初出社のドタバタまで全セリフを完全収録。最初の3シーンは無料でお試しできます。</p>
+              <div class="work-license" data-i18n="works.w1License">Public Domain（VOA Learning English）</div>
             </div>
           </article>
 
           <article class="work-card">
             <div class="work-thumb">
-              <img src="assets/images/work-voa2.jpg" alt="職場コメディドラマ アナの職場サバイバルのワンシーン" width="720" height="405" loading="lazy">
-              <span class="work-level">LV.2 中級 ・ 全3話 60シーン</span>
+              <img src="assets/images/work-voa-office.jpg" alt="オフィス英会話ドラマ アナの職場日記・入門のワンシーン" data-i18n-alt="works.w2Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w2Level">LV.1 初級 ・ 全1話 65シーン</span>
             </div>
             <div class="work-body">
-              <h3>職場コメディドラマ『アナの職場サバイバル』</h3>
-              <p>採用面接・43分大遅刻の会議・48時間の大吹雪中継まで。笑えて仕事ですぐ使える中級ビジネス＆日常英会話シットコム。</p>
-              <div class="work-license">Public Domain（VOA Learning English）</div>
+              <h3 data-i18n="works.w2Title">オフィス英会話ドラマ『アナの職場日記・入門』</h3>
+              <p data-i18n="works.w2Desc">ワシントンのテレビ局で上司との年次評価面談やチーム会議に挑むアナ。職場でそのまま使える基本表現を短いセリフで身につけます。</p>
+              <div class="work-license" data-i18n="works.w2License">Public Domain（VOA Learning English）</div>
             </div>
           </article>
 
           <article class="work-card">
             <div class="work-thumb">
-              <img src="assets/images/work-nasa.jpg" alt="NASAドキュメンタリー 宇宙と人をつなぐのワンシーン" width="720" height="405" loading="lazy">
-              <span class="work-level">LV.2 中級 ・ 全2話 12シーン</span>
+              <img src="assets/images/work-voa2.jpg" alt="職場コメディドラマ アナの職場サバイバルのワンシーン" data-i18n-alt="works.w3Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w3Level">LV.2 中級 ・ 全3話 169シーン</span>
             </div>
             <div class="work-body">
-              <h3>NASA ドキュメンタリー『宇宙と人をつなぐ』</h3>
-              <p>NASA の現場で働くネイティブ本人の自然な語り口で、フラップTや複数語の連結、実務英語のリズムを体得するドキュメンタリー編。</p>
-              <div class="work-license">Public Domain（NASA）</div>
+              <h3 data-i18n="works.w3Title">職場コメディドラマ『アナの職場サバイバル』</h3>
+              <p data-i18n="works.w3Desc">採用面接・43分大遅刻の会議・48時間の大吹雪中継まで。笑えて仕事ですぐ使える中級ビジネス＆日常英会話シットコム。</p>
+              <div class="work-license" data-i18n="works.w3License">Public Domain（VOA Learning English）</div>
             </div>
           </article>
 
           <article class="work-card">
             <div class="work-thumb">
-              <img src="assets/images/work-cosmos.jpg" alt="3D哲学コメディ Cosmos Laundromatのワンシーン" width="720" height="405" loading="lazy">
-              <span class="work-level">LV.2 中級 ・ 全3話 17シーン</span>
+              <img src="assets/images/work-nasa.jpg" alt="NASAドキュメンタリー 宇宙と人をつなぐのワンシーン" data-i18n-alt="works.w4Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w4Level">LV.2 中級 ・ 全2話 12シーン</span>
             </div>
             <div class="work-body">
-              <h3>3D哲学コメディ『Cosmos Laundromat』</h3>
-              <p>絶海の孤島で人生に悩む羊と謎のセールスマンが繰り広げるウィットと皮肉満載の掛け合い。圧倒的映像美の3D短編映画。</p>
-              <div class="work-license">CC BY 4.0（Blender Foundation）</div>
+              <h3 data-i18n="works.w4Title">NASA ドキュメンタリー『宇宙と人をつなぐ』</h3>
+              <p data-i18n="works.w4Desc">NASA の現場で働くネイティブ本人の自然な語り口で、フラップTや複数語の連結、実務英語のリズムを体得するドキュメンタリー編。</p>
+              <div class="work-license" data-i18n="works.w4License">Public Domain（NASA）</div>
             </div>
           </article>
 
           <article class="work-card">
             <div class="work-thumb">
-              <img src="assets/images/work-meridian.jpg" alt="ハリウッド実写ノワール Meridianのワンシーン" width="720" height="405" loading="lazy">
-              <span class="work-level">LV.3 上級 ・ 全3話 20シーン</span>
+              <img src="assets/images/work-cosmos.jpg" alt="3D哲学コメディ Cosmos Laundromatのワンシーン" data-i18n-alt="works.w5Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w5Level">LV.2 中級 ・ 全3話 48シーン</span>
             </div>
             <div class="work-body">
-              <h3>ハリウッド実写ノワール『Meridian』</h3>
-              <p>1940年代ロサンゼルス市警の刑事が謎の連続失踪事件を追う本格実写ミステリー。ハリウッド俳優による本物の高速会話に挑めます。</p>
-              <div class="work-license">CC BY 4.0（Netflix Open Content）</div>
+              <h3 data-i18n="works.w5Title">3D哲学コメディ『Cosmos Laundromat』</h3>
+              <p data-i18n="works.w5Desc">絶海の孤島で人生に悩む羊と謎のセールスマンが繰り広げるウィットと皮肉満載の掛け合い。圧倒的映像美の3D短編映画。</p>
+              <div class="work-license" data-i18n="works.w5License">CC BY 4.0（Blender Foundation）</div>
             </div>
           </article>
 
           <article class="work-card">
             <div class="work-thumb">
-              <img src="assets/images/work-tos.jpg" alt="実写SF映画 Tears of Steelのワンシーン" width="720" height="405" loading="lazy">
-              <span class="work-level">LV.3 上級 ・ 全4話 21シーン</span>
+              <img src="assets/images/work-meridian.jpg" alt="ハリウッド実写ノワール Meridianのワンシーン" data-i18n-alt="works.w6Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w6Level">LV.3 上級 ・ 全3話 75シーン</span>
             </div>
             <div class="work-body">
-              <h3>実写SF映画『Tears of Steel』</h3>
-              <p>感情のこもった高速な掛け合いや大胆な音の脱落（Could'a / shouldn't 等）に挑む実写SF編。字幕なしで映画が聞こえる快感を体感。</p>
-              <div class="work-license">CC BY 3.0（Blender Foundation）</div>
+              <h3 data-i18n="works.w6Title">ハリウッド実写ノワール『Meridian』</h3>
+              <p data-i18n="works.w6Desc">1940年代ロサンゼルス市警の刑事が謎の連続失踪事件を追う本格実写ミステリー。ハリウッド俳優による本物の高速会話に挑めます。</p>
+              <div class="work-license" data-i18n="works.w6License">CC BY 4.0（Netflix Open Content）</div>
             </div>
           </article>
 
           <article class="work-card">
             <div class="work-thumb">
-              <img src="assets/images/work-sprite.jpg" alt="英国ホラーコメディ Sprite Frightのワンシーン" width="720" height="405" loading="lazy">
-              <span class="work-level">LV.3 上級 ・ 全3話 20シーン</span>
+              <img src="assets/images/work-tos.jpg" alt="実写SF映画 Tears of Steelのワンシーン" data-i18n-alt="works.w7Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w7Level">LV.3 上級 ・ 全4話 24シーン</span>
             </div>
             <div class="work-body">
-              <h3>英国ホラーコメディ『Sprite Fright』</h3>
-              <p>80年代イギリスの森で巻き起こるドタバタ3D短編映画。イギリス英語の抑揚やスラング、ブラックユーモアまで幅広く鍛えられます。</p>
-              <div class="work-license">CC BY 4.0（Blender Foundation）</div>
+              <h3 data-i18n="works.w7Title">実写SF映画『Tears of Steel』</h3>
+              <p data-i18n="works.w7Desc">感情のこもった高速な掛け合いや大胆な音の脱落（Could'a / shouldn't 等）に挑む実写SF編。字幕なしで映画が聞こえる快感を体感。</p>
+              <div class="work-license" data-i18n="works.w7License">CC BY 3.0（Blender Foundation）</div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/images/work-sprite.jpg" alt="英国ホラーコメディ Sprite Frightのワンシーン" data-i18n-alt="works.w8Alt" width="720" height="405" loading="lazy">
+              <span class="work-level" data-i18n="works.w8Level">LV.3 上級 ・ 全3話 46シーン</span>
+            </div>
+            <div class="work-body">
+              <h3 data-i18n="works.w8Title">英国ホラーコメディ『Sprite Fright』</h3>
+              <p data-i18n="works.w8Desc">80年代イギリスの森で巻き起こるドタバタ3D短編映画。イギリス英語の抑揚やスラング、ブラックユーモアまで幅広く鍛えられます。</p>
+              <div class="work-license" data-i18n="works.w8License">CC BY 4.0（Blender Foundation）</div>
             </div>
           </article>
         </div>
@@ -435,63 +456,63 @@
     <section id="pricing" class="section">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow">日本版の料金プラン（提供予定）</div>
-          <h2 class="section-title">
+          <div class="eyebrow" data-i18n="pricing.eyebrow">日本版の料金プラン</div>
+          <h2 class="section-title" data-i18n-html="pricing.title">
             <span class="ib">すべてのコースを</span><span class="ib">初回3日間無料で。</span>
           </h2>
-          <p class="section-lead">
+          <p class="section-lead" data-i18n="pricing.lead">
             キキトレは無料でダウンロードできます。キキトレ Pro は月額・年額のどちらも、初回無料体験の対象の方は3日間すべてのコースを利用できます。
           </p>
         </div>
 
         <div class="pricing-grid">
           <div class="price-card">
-            <h3 style="margin:0;">無料サンプル</h3>
-            <div class="price-amount">¥0 <span>/ 3シーン</span></div>
+            <h3 style="margin:0;" data-i18n="pricing.freeTitle">無料サンプル</h3>
+            <div class="price-amount" data-i18n-html="pricing.freeAmount">¥0 <span>/ 3シーン</span></div>
             <ul class="price-list">
-              <li>LV.1 日常ドラマの最初の3シーン</li>
-              <li>「英語ネイティブ脱力評価エンジン」による弱音OK判定</li>
-              <li>日本語訳・単語解説・脱カタカナ音の正体</li>
-              <li>100% 端末内オフライン処理</li>
+              <li data-i18n="pricing.freeLi1">LV.1 日常ドラマの最初の3シーン</li>
+              <li data-i18n="pricing.freeLi2">「英語ネイティブ脱力評価エンジン」による弱音OK判定</li>
+              <li data-i18n="pricing.freeLi3">日本語訳・単語解説・脱カタカナ音の正体</li>
+              <li data-i18n="pricing.freeLi4">100% 端末内オフライン処理</li>
             </ul>
             <div style="margin-top:auto; padding-top:14px;">
-              <a class="btn btn-secondary" style="width:100%;" href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer">App Store で無料ダウンロード</a>
+              <a class="btn btn-secondary" style="width:100%;" data-appstore-link href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer" data-i18n="pricing.freeCta">App Store で無料ダウンロード</a>
             </div>
           </div>
 
           <div class="price-card featured">
-            <span class="popular-badge">月額12か月分より960円お得</span>
-            <h3 style="margin:0;">キキトレ Pro 年額</h3>
-            <div class="price-amount">¥4,800 <span>/ 年（月あたり¥400）</span></div>
-            <p style="margin:0; font-size:0.84rem; font-weight:800; color:var(--brand);">初回対象の方は3日間無料</p>
+            <span class="popular-badge" data-i18n="pricing.yearlyBadge">月額12か月分より960円お得</span>
+            <h3 style="margin:0;" data-i18n="pricing.yearlyTitle">キキトレ Pro 年額</h3>
+            <div class="price-amount" data-i18n-html="pricing.yearlyAmount">¥4,800 <span>/ 年（月あたり¥400）</span></div>
+            <p style="margin:0; font-size:0.84rem; font-weight:800; color:var(--brand);" data-i18n="pricing.trialNote">初回対象の方は3日間無料</p>
             <ul class="price-list">
-              <li>日常会話から上級映画まで全8コース・535シーン</li>
-              <li>エピソードの連続ストーリー再生＆エンディング視聴</li>
-              <li>パーソナル弱点レポート＆6大音声変化ドリル</li>
-              <li>間隔反復（SRS）で忘れる前に自動復習</li>
+              <li data-i18n="pricing.yearlyLi1">日常会話から上級映画まで全8コース・535シーン</li>
+              <li data-i18n="pricing.yearlyLi2">エピソードの連続ストーリー再生＆エンディング視聴</li>
+              <li data-i18n="pricing.yearlyLi3">パーソナル弱点レポート＆6大音声変化ドリル</li>
+              <li data-i18n="pricing.yearlyLi4">間隔反復（SRS）で忘れる前に自動復習</li>
             </ul>
             <div style="margin-top:auto; padding-top:14px;">
-              <a class="btn btn-primary" style="width:100%;" href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer">App Store で3日間無料体験</a>
+              <a class="btn btn-primary" style="width:100%;" data-appstore-link href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer" data-i18n="pricing.yearlyCta">App Store で3日間無料体験</a>
             </div>
           </div>
 
           <div class="price-card">
-            <h3 style="margin:0;">キキトレ Pro 月額</h3>
-            <div class="price-amount">¥480 <span>/ 月</span></div>
-            <p style="margin:0; font-size:0.84rem; font-weight:800; color:var(--brand);">初回対象の方は3日間無料</p>
+            <h3 style="margin:0;" data-i18n="pricing.monthlyTitle">キキトレ Pro 月額</h3>
+            <div class="price-amount" data-i18n-html="pricing.monthlyAmount">¥480 <span>/ 月</span></div>
+            <p style="margin:0; font-size:0.84rem; font-weight:800; color:var(--brand);" data-i18n="pricing.trialNote">初回対象の方は3日間無料</p>
             <ul class="price-list">
-              <li>年額プランとまったく同じ全機能が利用可能</li>
-              <li>1ヶ月単位で気軽にスタート</li>
-              <li>いつでも iPhone の「設定」から解約OK</li>
-              <li>広告ゼロ・通信量ゼロで毎日集中</li>
+              <li data-i18n="pricing.monthlyLi1">年額プランとまったく同じ全機能が利用可能</li>
+              <li data-i18n="pricing.monthlyLi2">1ヶ月単位で気軽にスタート</li>
+              <li data-i18n="pricing.monthlyLi3">いつでも iPhone の「設定」から解約OK</li>
+              <li data-i18n="pricing.monthlyLi4">広告ゼロ・通信量ゼロで毎日集中</li>
             </ul>
             <div style="margin-top:auto; padding-top:14px;">
-              <a class="btn btn-secondary" style="width:100%;" href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer">App Store でダウンロード</a>
+              <a class="btn btn-secondary" style="width:100%;" data-appstore-link href="https://apps.apple.com/jp/app/id6846575203" target="_blank" rel="noopener noreferrer" data-i18n="pricing.monthlyCta">App Store でダウンロード</a>
             </div>
           </div>
         </div>
 
-        <p class="pricing-note">
+        <p class="pricing-note" data-i18n="pricing.note">
           ※ 日本の App Store での提供料金です。初回無料体験は月額・年額を通じて、対象の方お一人につき1回です。体験終了後は選択したプランの料金で自動更新されます。サブスクリプションは期間終了の24時間前までに iPhone の「設定 &gt; Apple Account &gt; サブスクリプション」から解約できます。購入時は App Store の表示価格が適用されます。
         </p>
       </div>
@@ -501,26 +522,26 @@
     <section class="section section-soft">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow">FAQ ・ よくあるご質問</div>
-          <h2 class="section-title">はじめる前のギモン</h2>
+          <div class="eyebrow" data-i18n="faq.eyebrow">FAQ ・ よくあるご質問</div>
+          <h2 class="section-title" data-i18n="faq.title">はじめる前のギモン</h2>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>本当に弱い音（a / to / the など）が不明瞭でも合格になりますか？</summary>
-            <p>はい。英語は「意味の核となる大切な語（山）」が伝わればネイティブにも問題なく通じます。キキトレでは大切な語をしっかり評価し、つなぎの弱い語は低信頼度や脱落でも「弱音OK」として許容します。逆に弱い語を長く丁寧に言いすぎた時にネイティブ流へ導きます。</p>
+            <summary data-i18n="faq.q1">本当に弱い音（a / to / the など）が不明瞭でも合格になりますか？</summary>
+            <p data-i18n="faq.a1">はい。英語は「意味の核となる大切な語（山）」が伝わればネイティブにも問題なく通じます。キキトレでは大切な語をしっかり評価し、つなぎの弱い語は低信頼度や脱落でも「弱音OK」として許容します。逆に弱い語を長く丁寧に言いすぎた時にネイティブ流へ導きます。</p>
           </details>
           <details class="faq-item">
-            <summary>英語初心者でも使えますか？</summary>
-            <p>もちろんです。LV.1 初級は「I want to cook dinner.」など中学英語レベルの短い日常会話ドラマ（全74シーン）から始まり、練習後には日本語訳・重要単語の意味・会話のポイントもすぐ確認できます。その同じリズム感覚のまま LV.2 中級・LV.3 上級映画へ進めます。</p>
+            <summary data-i18n="faq.q2">英語初心者でも使えますか？</summary>
+            <p data-i18n="faq.a2">もちろんです。LV.1 初級は「I want to cook dinner.」など中学英語レベルの短い日常会話ドラマ（全96シーン）から始まり、練習後には日本語訳・重要単語の意味・会話のポイントもすぐ確認できます。その同じリズム感覚のまま LV.2 中級・LV.3 上級映画へ進めます。</p>
           </details>
           <details class="faq-item">
-            <summary>オフラインでも発音判定できますか？音声データは送信されますか？</summary>
-            <p>発話の音響認識・強弱分類・音声変化解析・波形比較を行うキキトレ独自エンジンはすべて iPhone 端末内で完結します（100% オンデバイス処理）。録音した音声が外部サーバーに送信・保存されることは一切ありません。地下鉄や飛行機内でも通信量ゼロで練習できます。</p>
+            <summary data-i18n="faq.q3">オフラインでも発音判定できますか？音声データは送信されますか？</summary>
+            <p data-i18n="faq.a3">発話の音響認識・強弱分類・音声変化解析・波形比較を行うキキトレ独自エンジンはすべて iPhone 端末内で完結します（100% オンデバイス処理）。録音した音声が外部サーバーに送信・保存されることは一切ありません。地下鉄や飛行機内でも通信量ゼロで練習できます。</p>
           </details>
           <details class="faq-item">
-            <summary>対応OSと必要な設定はありますか？</summary>
-            <p>iOS 18.0 以降の iPhone に対応しています。初回起動時に「マイク」と「音声認識」のアクセス許可をオンにしてご利用ください（iOS 26 以降の Apple Intelligence 対応機種では、オンデバイスAIコーチの追加アドバイスもオフライン動作します）。</p>
+            <summary data-i18n="faq.q4">対応OSと必要な設定はありますか？</summary>
+            <p data-i18n="faq.a4">iOS 18.0 以降の iPhone に対応しています。初回起動時に「マイク」と「音声認識」のアクセス許可をオンにしてご利用ください（iOS 26 以降の Apple Intelligence 対応機種では、オンデバイスAIコーチの追加アドバイスもオフライン動作します）。</p>
           </details>
         </div>
       </div>
@@ -533,41 +554,42 @@
         <div>
           <div class="footer-brand">
             <img class="brand-mark" src="assets/images/kikitore-mark.png" alt="" width="42" height="42">
-            <span class="brand-wordmark">キキトレ</span>
+            <span class="brand-wordmark" data-i18n="common.brand">キキトレ</span>
           </div>
-          <p style="margin:0; font-size:0.86rem; color:#94a3b8; max-width:380px;">
+          <p style="margin:0; font-size:0.86rem; color:#94a3b8; max-width:380px;" data-i18n="common.footerTagline">
             音声学の論文に基づく「脱力リズム採点」と実写ネイティブ動画で、映画・ドラマの上級英語が聞こえる耳を育てる iOS アプリ。
           </p>
         </div>
 
         <div class="footer-col">
-          <h4>アプリ情報</h4>
+          <h4 data-i18n="common.footerColApp">アプリ情報</h4>
           <ul>
-            <li><a href="./#science">科学的根拠（引用論文）</a></li>
-            <li><a href="./#demo">リアル音声デモ</a></li>
-            <li><a href="./#works">収録作品ラインナップ</a></li>
-            <li><a href="./#pricing">料金プラン</a></li>
+            <li><a href="./#science" data-i18n="common.footerScience">科学的根拠（引用論文）</a></li>
+            <li><a href="./#demo" data-i18n="common.footerDemo">リアル音声デモ</a></li>
+            <li><a href="./#works" data-i18n="common.footerWorks">収録作品ラインナップ</a></li>
+            <li><a href="./#pricing" data-i18n="common.footerPricing">料金プラン</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>サポート・法務</h4>
+          <h4 data-i18n="common.footerColSupport">サポート・法務</h4>
           <ul>
-            <li><a href="support/">サポート・お問い合わせ</a></li>
-            <li><a href="privacy/">プライバシーポリシー</a></li>
-            <li><a href="terms/">利用規約（サブスクリプション）</a></li>
-            <li><a href="sources/">収録素材ライセンス・学術出典</a></li>
+            <li><a href="support/" data-i18n="common.footerSupport">サポート・お問い合わせ</a></li>
+            <li><a href="privacy/" data-i18n="common.footerPrivacy">プライバシーポリシー</a></li>
+            <li><a href="terms/" data-i18n="common.footerTerms">利用規約（サブスクリプション）</a></li>
+            <li><a href="sources/" data-i18n="common.footerSources">収録素材ライセンス・学術出典</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 キキトレ (ki-84). All rights reserved.</span>
-        <span>本サイトは広告・追跡Cookie・外部アクセス解析を一切使用していません。</span>
+        <span data-i18n="common.footerCopy">&copy; 2026 キキトレ (ki-84). All rights reserved.</span>
+        <span data-i18n="common.footerNoTrack">本サイトは広告・追跡Cookie・外部アクセス解析を一切使用していません。</span>
       </div>
     </div>
   </footer>
 
+  <script src="assets/i18n.js" data-i18n-base="assets/i18n" defer></script>
   <script src="assets/demo.js" defer></script>
 </body>
 </html>

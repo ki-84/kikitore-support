@@ -1,6 +1,12 @@
-# キキトレ (`Kikitore`) — 公式PR・サポートサイト
+# キキトレ (`Kikitore` / `English by Ear`) — 公式PR・サポートサイト（34言語対応）
 
-iOSアプリ「キキトレ」の公式プロモーションページ（LP）、リアル音声デモ、サポート、プライバシーポリシー、利用規約（サブスクリプション）、および収録素材ライセンス・学術出典を公開する静的サイトです。
+iOSアプリ「キキトレ（English by Ear）」の公式プロモーションページ（LP）、リアル音声デモ、サポート、プライバシーポリシー、利用規約（サブスクリプション）、および収録素材ライセンス・学術出典を公開する34言語対応の静的サイトです。
+
+## 多言語対応（世界34言語・RTL対応）
+
+- アプリ本体（v1.1.0）と同じ全34言語（`ja`, `en`, `ko`, `zh-Hans`, `zh-Hant`, `es`, `fr`, `de`, `pt-BR`, `pt-PT`, `it`, `vi`, `th`, `id`, `ar`, `hi`, `ru`, `tr`, `pl`, `nl`, `sv`, `da`, `fi`, `nb`, `cs`, `sk`, `hu`, `ro`, `hr`, `uk`, `el`, `he`, `ms`, `ca`）に対応しています。
+- ブラウザ言語の自動検出（`navigator.languages`）、ヘッダーの言語スイッチャー、`?lang=<code>` クエリパラメータ、およびアラビア語・ヘブライ語の RTL レイアウトに対応しています。
+- 各言語辞書は `docs/assets/i18n/<lang>.json` に分割配置され、必要な1言語のみをオンデマンドで読み込みます。
 
 ## GitHub Pages 公開URL（公開元：`main` ブランチ `/docs`）
 
@@ -14,17 +20,11 @@ iOSアプリ「キキトレ」の公式プロモーションページ（LP）、
 
 ## ローカル確認＆整合性チェック
 
-外部パッケージ不要（Python 3 標準ライブラリのみ）でチェック・プレビューできます。
+外部パッケージ不要（Python 3 標準ライブラリのみ）で全ページ・全34言語辞書の整合性をチェック・プレビューできます。
 
 ```sh
 python3 scripts/check_site.py
 python3 -m http.server 8765 --bind 127.0.0.1 --directory docs
 ```
 
-http://127.0.0.1:8765/ を開いて PC・スマホ表示やリアル音声デモを確認してください。
-
-## GitHub Pages の有効化手順（初回のみ）
-
-1. GitHub リポジトリ（`https://github.com/ki-84/kikitore-support`）の **Settings → Pages** を開く
-2. **Source** を `Deploy from a branch`、**Branch** を `main` / `/docs` に設定して **Save**
-3. 1〜2分後に `https://ki-84.github.io/kikitore-support/` が公開されます
+`http://127.0.0.1:8765/`（または `?lang=en`, `?lang=ko`, `?lang=ar` 等）を開いて PC・スマホ表示やリアル音声デモを確認してください。

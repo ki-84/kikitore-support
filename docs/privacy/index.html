@@ -7,83 +7,93 @@
   <meta name="description" content="iOSアプリ「キキトレ」および本サポートサイトのプライバシーポリシー。音声認識・発音診断は100%端末内で完結し、音声データを外部送信しません。">
   <link rel="canonical" href="https://ki-84.github.io/kikitore-support/privacy/">
   <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <script>
+    (function(){try{var p=new URLSearchParams(location.search).get("lang");var s=localStorage.getItem("kikitore_site_lang");var l=(p||s||(navigator.languages&&navigator.languages[0])||navigator.language||"en").toLowerCase();if(!l.startsWith("ja")){document.documentElement.classList.add("i18n-loading");setTimeout(function(){document.documentElement.classList.remove("i18n-loading");},800);}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
-<body>
+<body data-page="privacy">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="../">
-        <img class="brand-icon" src="../assets/images/app-icon.png" alt="キキトレ" width="38" height="38">
-        <span>キキトレ</span>
+        <img class="brand-icon" src="../assets/images/app-icon.png" alt="キキトレ" data-i18n-alt="common.brand" width="38" height="38">
+        <span data-i18n="common.brand">キキトレ</span>
       </a>
-      <nav class="nav-links" aria-label="メインナビゲーション">
-        <a href="../#science">科学的根拠</a>
-        <a href="../#pricing">料金プラン</a>
-        <a href="../support/">サポート</a>
-        <a href="./" aria-current="page">プライバシー</a>
-        <a href="../terms/">利用規約</a>
+      <nav class="nav-links" aria-label="メインナビゲーション" data-i18n-aria="common.navAria">
+        <a href="../#science" data-i18n="common.navScience">科学的根拠</a>
+        <a href="../#pricing" data-i18n="common.navPricing">料金プラン</a>
+        <a href="../support/" data-i18n="common.navSupport">サポート</a>
+        <a href="./" aria-current="page" data-i18n="common.navPrivacy">プライバシー</a>
+        <a href="../terms/" data-i18n="common.navTerms">利用規約</a>
       </nav>
-      <a class="btn btn-secondary btn-sm" href="../">トップへ戻る</a>
+      <div class="header-actions">
+        <select id="lang-switcher" class="lang-select" aria-label="言語を選択" data-i18n-aria="common.langAria">
+          <option value="ja">日本語</option>
+        </select>
+        <a class="btn btn-secondary btn-sm" href="../" data-i18n="common.backHome">トップへ戻る</a>
+      </div>
     </div>
   </header>
 
   <section class="doc-hero">
     <div class="container">
-      <div class="eyebrow">PRIVACY POLICY</div>
-      <h1>プライバシーポリシー</h1>
-      <p class="doc-meta">最終改定日：2026年12月5日 ／ 運営者：ki-84</p>
+      <div class="eyebrow" data-i18n="privacy.eyebrow">PRIVACY POLICY</div>
+      <h1 data-i18n="privacy.title">プライバシーポリシー</h1>
+      <p class="doc-meta" data-i18n="privacy.meta">最終改定日：2026年12月26日 ／ 運営者：ki-84</p>
     </div>
   </section>
 
   <main class="container doc-content">
     <section class="doc-card">
-      <h2>1. 基本方針</h2>
-      <p>iOS アプリ「キキトレ」（以下「本アプリ」）は、ユーザーのプライバシー保護を最優先に設計されています。本アプリはアカウント登録を必要とせず、発話音声の認識・発音採点・学習履歴の保存をすべてユーザーの iPhone 端末内（オンデバイス）で完結させます。</p>
+      <h2 data-i18n="privacy.s1Title">1. 基本方針</h2>
+      <p data-i18n="privacy.s1P">iOS アプリ「キキトレ」（以下「本アプリ」）は、ユーザーのプライバシー保護を最優先に設計されています。本アプリはアカウント登録を必要とせず、発話音声の認識・発音採点・学習履歴の保存をすべてユーザーの iPhone 端末内（オンデバイス）で完結させます。</p>
     </section>
 
     <section class="doc-card">
-      <h2>2. マイク・音声データおよび音声認識の取り扱い</h2>
+      <h2 data-i18n="privacy.s2Title">2. マイク・音声データおよび音声認識の取り扱い</h2>
       <ul>
-        <li>本アプリは発音トレーニングおよび聞き比べ再生のために、ユーザーの許可を得たうえで iPhone のマイクおよび Apple オンデバイス音声認識（<code>SFSpeechRecognizer</code>）を使用します。</li>
-        <li>録音された音声および認識テキストは<strong>すべて端末内のみで処理され、開発者や第三者の外部サーバーへ送信・収集されることは一切ありません</strong>。</li>
-        <li>聞き比べ用に一時保存される直近の録音ファイルは端末内の一時領域にのみ保持され、次の録音またはアプリ削除時に上書き・消去されます。</li>
-        <li>iOS 26 以降の Apple Intelligence 対応端末で提供される追加コーチ機能も、Apple のオンデバイス基盤モデルのみを使用し外部送信を行いません。</li>
+        <li data-i18n-html="privacy.s2Li1">本アプリは発音トレーニングおよび聞き比べ再生のために、ユーザーの許可を得たうえで iPhone のマイクおよび Apple オンデバイス音声認識（<code>SFSpeechRecognizer</code>）を使用します。</li>
+        <li data-i18n-html="privacy.s2Li2">録音された音声および認識テキストは<strong>すべて端末内のみで処理され、開発者や第三者の外部サーバーへ送信・収集されることは一切ありません</strong>。</li>
+        <li data-i18n="privacy.s2Li3">聞き比べ用に一時保存される直近の録音ファイルは端末内の一時領域にのみ保持され、次の録音またはアプリ削除時に上書き・消去されます。</li>
+        <li data-i18n="privacy.s2Li4">iOS 26 以降の Apple Intelligence 対応端末で提供される追加コーチ機能も、Apple のオンデバイス基盤モデルのみを使用し外部送信を行いません。</li>
       </ul>
     </section>
 
     <section class="doc-card">
-      <h2>3. 端末内に保存される学習データ</h2>
-      <p>学習進捗、発話スコア、弱点レポート集計データ、アプリ設定（目標時間・判定の厳しさ・効果音設定等）は、Apple の SwiftData および UserDefaults によりユーザーの端末内にのみ保存されます。開発者がこれらのデータへアクセスすることはありません。</p>
+      <h2 data-i18n="privacy.s3Title">3. 端末内に保存される学習データ</h2>
+      <p data-i18n="privacy.s3P">学習進捗、発話スコア、弱点レポート集計データ、アプリ設定（目標時間・判定の厳しさ・効果音設定等）は、Apple の SwiftData および UserDefaults によりユーザーの端末内にのみ保存されます。開発者がこれらのデータへアクセスすることはありません。</p>
     </section>
 
     <section class="doc-card">
-      <h2>4. アプリ内課金（サブスクリプション）</h2>
-      <p>本アプリの有料プラン（キキトレ Pro）の決済および購入状態の管理は、Apple Inc. の App Store および StoreKit 2 を通じて安全に処理されます。開発者がユーザーのクレジットカード情報や Apple Account の個人情報を取得・保管することはありません。</p>
+      <h2 data-i18n="privacy.s4Title">4. アプリ内課金（サブスクリプション）</h2>
+      <p data-i18n="privacy.s4P">本アプリの有料プラン（キキトレ Pro）の決済および購入状態の管理は、Apple Inc. の App Store および StoreKit 2 を通じて安全に処理されます。開発者がユーザーのクレジットカード情報や Apple Account の個人情報を取得・保管することはありません。</p>
     </section>
 
     <section class="doc-card">
-      <h2>5. 広告・トラッキング・解析SDKについて</h2>
-      <p>本アプリおよび本公式サイトは、第三者広告 SDK、行動追跡トラッカー、解析用 Cookie を一切組み込んでいません。</p>
+      <h2 data-i18n="privacy.s5Title">5. 広告・トラッキング・解析SDKについて</h2>
+      <p data-i18n="privacy.s5P">本アプリおよび本公式サイトは、第三者広告 SDK、行動追跡トラッカー、解析用 Cookie を一切組み込んでいません。</p>
     </section>
 
     <section class="doc-card">
-      <h2>6. お問い合わせ時に提供される情報</h2>
-      <p>サポート窓口として GitHub Issues をご利用いただく場合、投稿された情報は GitHub, Inc. のプライバシーポリシーおよび利用規約に従って公開・管理されます。お問い合わせの際は個人情報を含めないようご注意ください。</p>
+      <h2 data-i18n="privacy.s6Title">6. お問い合わせ時に提供される情報</h2>
+      <p data-i18n="privacy.s6P">サポート窓口として GitHub Issues をご利用いただく場合、投稿された情報は GitHub, Inc. のプライバシーポリシーおよび利用規約に従って公開・管理されます。お問い合わせの際は個人情報を含めないようご注意ください。</p>
     </section>
 
     <section class="doc-card">
-      <h2>7. 本ポリシーの変更</h2>
-      <p>法令改正や機能追加に伴い、本プライバシーポリシーを変更することがあります。重要な変更がある場合は本ページ上でお知らせします。</p>
+      <h2 data-i18n="privacy.s7Title">7. 本ポリシーの変更</h2>
+      <p data-i18n="privacy.s7P">法令改正や機能追加に伴い、本プライバシーポリシーを変更することがあります。重要な変更がある場合は本ページ上でお知らせします。</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="padding-top:0;">
-        <span>&copy; 2026 キキトレ (ki-84).</span>
-        <span><a href="../">トップ</a> / <a href="../support/">サポート</a> / <a href="../terms/">利用規約</a> / <a href="../sources/">出典・ライセンス</a></span>
+        <span data-i18n="common.footerCopyShort">&copy; 2026 キキトレ (ki-84).</span>
+        <span><a href="../" data-i18n="common.footerHome">トップ</a> / <a href="../support/" data-i18n="common.navSupport">サポート</a> / <a href="../terms/" data-i18n="common.navTerms">利用規約</a> / <a href="../sources/" data-i18n="common.navSources">出典・ライセンス</a></span>
       </div>
     </div>
   </footer>
+
+  <script src="../assets/i18n.js" data-i18n-base="../assets/i18n" defer></script>
 </body>
 </html>

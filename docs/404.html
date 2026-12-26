@@ -5,14 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ページが見つかりません — キキトレ</title>
   <link rel="icon" href="/kikitore-support/assets/images/favicon.png" type="image/png">
+  <script>
+    (function(){try{var p=new URLSearchParams(location.search).get("lang");var s=localStorage.getItem("kikitore_site_lang");var l=(p||s||(navigator.languages&&navigator.languages[0])||navigator.language||"en").toLowerCase();if(!l.startsWith("ja")){document.documentElement.classList.add("i18n-loading");setTimeout(function(){document.documentElement.classList.remove("i18n-loading");},800);}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="/kikitore-support/assets/style.css">
 </head>
-<body>
+<body data-page="404">
   <main class="container" style="padding:100px 0; text-align:center; max-width:560px;">
-    <img src="/kikitore-support/assets/images/app-icon.png" alt="キキトレ" width="72" height="72" style="margin:0 auto 20px; border-radius:18px;">
-    <h1 style="margin:0 0 12px; font-size:1.8rem; font-weight:900;">ページが見つかりませんでした</h1>
-    <p style="color:var(--text-muted); margin:0 0 24px;">URLが変更されたか、ページが移動した可能性があります。</p>
-    <a class="btn btn-primary" href="/kikitore-support/">キキトレ トップページへ</a>
+    <div style="margin-bottom:24px;">
+      <select id="lang-switcher" class="lang-select" aria-label="言語を選択" data-i18n-aria="common.langAria">
+        <option value="ja">日本語</option>
+      </select>
+    </div>
+    <img src="/kikitore-support/assets/images/app-icon.png" alt="キキトレ" data-i18n-alt="common.brand" width="72" height="72" style="margin:0 auto 20px; border-radius:18px;">
+    <h1 style="margin:0 0 12px; font-size:1.8rem; font-weight:900;" data-i18n="notfound.h1">ページが見つかりませんでした</h1>
+    <p style="color:var(--text-muted); margin:0 0 24px;" data-i18n="notfound.p">URLが変更されたか、ページが移動した可能性があります。</p>
+    <a class="btn btn-primary" href="/kikitore-support/" data-i18n="notfound.cta">キキトレ トップページへ</a>
   </main>
+  <script src="/kikitore-support/assets/i18n.js" data-i18n-base="/kikitore-support/assets/i18n" defer></script>
 </body>
 </html>
